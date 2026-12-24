@@ -553,6 +553,7 @@ const GEAR = [
   ["Peek Epilogue For Two", "https://peekmousepads.com/products/epilogue-for-two-mousepad", "img/gear/peek-epilogue.webp"]]},
  {c:"Keyboards", i:"kb", items:[
   ["PIIFOX LUNA Muse75 Pro", "https://bit.ly/4jCxR1v", "img/gear/piifox-luna-muse75.webp"],
+  ["Attack Shark X68 HE", "https://a.co/d/0eEzbRPO", "img/gear/attack-shark-x68-he.webp"],
   ["Attack Shark R86 HE", "https://a.co/d/04FgTx0U", "img/gear/attack-shark-r86-he.webp"],
   ["AJAZZ AK680 V3 Magnetic", "https://ajazzbrand.com/products/ajazz-ak680-v3-magnetic-switch-keyboard-wired-mechanical-gaming-keyboard-60-layout-carbon-fiber-shell-rgb-lighting-8k-hz-polling-rate-rt-0-001mm-5-layer-padding-web-based-driver-includes-keyboard-lanyard", "img/gear/ajazz-ak680-v3.webp"],
   ["GravaStar UFO Magnetic Switch", "https://www.gravastar.com/products/gravastar-ufo-magnetic-switch-hall-effect-gaming-switches", "img/gear/gravastar-ufo.webp"],
@@ -672,10 +673,10 @@ const GALLERY = [
 /* Newest sponsored: newest first, keep 5. kind = "Review" or "Showcase".
    link = a review page (#r-...) or a product link. */
 const NEWEST = [
+  {n:"Attack Shark X68 HE", b:"Attack Shark", img:"img/gear/attack-shark-x68-he.webp", link:"https://a.co/d/0eEzbRPO", kind:"Showcase"},
   {n:"PEYAKO Smart Cushion", b:"PEYAKO", img:"img/gear/peyako-cushion.webp", link:"https://peyako.com/products/peyako-smart-cushion", kind:"Showcase"},
   {n:"ANJANK GlowDock", b:"ANJANK", img:"img/gear/anjank-glowdock.webp", link:"https://anjank.com/products/anjank-glowdock-qi2-charger-station", kind:"Showcase"},
   {n:"EPZ G10 Pro", b:"EPZ", img:"img/gear/epz-g10-pro.webp", link:"https://epzaudio.com/products/epz-g10-pro-gaming-iems", kind:"Showcase"},
-  {n:"PIIFOX LUNA Muse75 Pro", b:"PIIFOX", img:"img/gear/piifox-luna-muse75.webp", link:"https://bit.ly/4jCxR1v", kind:"Showcase"},
   {n:"EMEET SmartCam C960 Ultra", b:"EMEET", img:"img/gear/emeet-c960-ultra.webp", link:"https://emeet.com/products/emeet-smartcam-c960-ultra", kind:"Showcase"}
 ];
 const REVIEWS = [
@@ -768,7 +769,7 @@ document.addEventListener('click', async e => {
 });
 
 /* gear prices: regular US price at the linked store (looked up Dec 2026). Leave an item out if unknown. */
-const PRICES = {"G-Wolves Lycan 8K": 132, "Orbital Pathfinder": 145, "ARYE RCC-1": 169.99, "Arbiter Studio Akitsu Medium": 140, "ATK Blazing Sky Zero": 89.98, "ATK A9 Mini+": 99.98, "Mambasnake M2 Carbon Fiber": 56.99, "Attack Shark V2 Air": 79.99, "Attack Shark X8 Ultra": 65.99, "Attack Shark RS3": 109.99, "Peek Epilogue For Two": 39.99, "PIIFOX LUNA Muse75 Pro": 98.4, "Attack Shark R86 HE": 129.99, "AJAZZ AK680 V3 Magnetic": 75.9, "GravaStar UFO Magnetic Switch": 19.95, "Lofree Flow Lite84": 129, "Attack Shark M36 HE": 42.99, "Attack Shark R82 HE": 75.99, "GameSir T7 Pro (Xbox)": 89.99, "GameSir G7 Pro": 79.99, "GameSir G7 Pro Aim Lab Edition": 79.99, "GameSir Super Nova (HE sticks)": 49.99, "EasySMX X05 Pro (Amazon)": 35.99, "EasySMX X05 Pro (EasySMX)": 35.99, "EPZ G10 Pro": 35.99, "CCA Polaris Pro": 19.9, "ATK Horizon": 84.98, "FOSI Audio IM4": 99.99, "Kiwi Ears × B_Media Chorus": 39.99, "KZ Axas": 26.99, "CCA Falcon": 27, "CCA Xyrra": 29.99, "HyperX Cloud III S": 179.99, "FIFINE H18V Lite": 72.99, "TANCHJIM Rita": 89.99, "MAONO PD200W": 99.99, "HyperX QuadCast 2 S": 199.99, "Fosi Audio C3": 129.99, "PEYAKO Smart Cushion": 169, "ANJANK GlowDock": 99.99, "SJCAM C400 Pro": 189, "EMEET SmartCam C960 Ultra": 99.99, "KEMOVE P10 Puller": 19.99, "SMSL Nano ONE Pro": 53.29, "ZEEHOO 3-in-1 Wireless Charger": 49.99, "ORICO Rechargeable AA Pack": 69.99, "ORICO Laptop Stand": 39.99};
+const PRICES = {"G-Wolves Lycan 8K": 132, "Orbital Pathfinder": 145, "ARYE RCC-1": 169.99, "Arbiter Studio Akitsu Medium": 140, "ATK Blazing Sky Zero": 89.98, "ATK A9 Mini+": 99.98, "Mambasnake M2 Carbon Fiber": 56.99, "Attack Shark V2 Air": 79.99, "Attack Shark X8 Ultra": 65.99, "Attack Shark RS3": 109.99, "Peek Epilogue For Two": 39.99, "PIIFOX LUNA Muse75 Pro": 98.4, "Attack Shark X68 HE": 69.99, "Attack Shark R86 HE": 129.99, "AJAZZ AK680 V3 Magnetic": 75.9, "GravaStar UFO Magnetic Switch": 19.95, "Lofree Flow Lite84": 129, "Attack Shark M36 HE": 42.99, "Attack Shark R82 HE": 75.99, "GameSir T7 Pro (Xbox)": 89.99, "GameSir G7 Pro": 79.99, "GameSir G7 Pro Aim Lab Edition": 79.99, "GameSir Super Nova (HE sticks)": 49.99, "EasySMX X05 Pro (Amazon)": 35.99, "EasySMX X05 Pro (EasySMX)": 35.99, "EPZ G10 Pro": 35.99, "CCA Polaris Pro": 19.9, "ATK Horizon": 84.98, "FOSI Audio IM4": 99.99, "Kiwi Ears × B_Media Chorus": 39.99, "KZ Axas": 26.99, "CCA Falcon": 27, "CCA Xyrra": 29.99, "HyperX Cloud III S": 179.99, "FIFINE H18V Lite": 72.99, "TANCHJIM Rita": 89.99, "MAONO PD200W": 99.99, "HyperX QuadCast 2 S": 199.99, "Fosi Audio C3": 129.99, "PEYAKO Smart Cushion": 169, "ANJANK GlowDock": 99.99, "SJCAM C400 Pro": 189, "EMEET SmartCam C960 Ultra": 99.99, "KEMOVE P10 Puller": 19.99, "SMSL Nano ONE Pro": 53.29, "ZEEHOO 3-in-1 Wireless Charger": 49.99, "ORICO Rechargeable AA Pack": 69.99, "ORICO Laptop Stand": 39.99};
 /* gear: one tab per category; search looks across everything; mice get grip + weight filters; every tab gets a price slider */
 let cat = GEAR[0].c, q = '', grip = '', wmax = 70, pmax = Infinity, fopen = false;
 const all = GEAR.flatMap(g => g.items.map(([n,u,img,m]) => ({n,u,img,m,c:g.c,i:g.i,p:PRICES[n]})));
